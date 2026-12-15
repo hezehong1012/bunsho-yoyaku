@@ -65,5 +65,7 @@ document.getElementById('resultMeta').textContent=(txt.match(/\S+/g)||[]).length
 document.getElementById('copyBtn').addEventListener('click',function(){var b=this,x=document.getElementById('resultText').textContent;if(navigator.clipboard)navigator.clipboard.writeText(x).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1500);});});
 })();
 </script>
+<script src="/assets/fileread.js"></script>
+<script>FileReadWidget.attach({textarea:'inputText',charCount:'charCount',formError:'errBox',maxChars:15000});</script>
 </body>
 </html>

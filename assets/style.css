@@ -91,6 +91,7 @@ footer .links a{margin:0 8px;text-decoration:none}
 .updated{font-size:12px;color:#98a1ad;margin-top:8px}
 .uploadzone{display:block;border:2px dashed #9cc6d0;border-radius:12px;background:#f4fafb;padding:26px 18px;text-align:center;cursor:pointer;margin-bottom:12px;transition:border-color .15s,background .15s}
 .uploadzone:hover{border-color:var(--brand2);background:#eef7fa}
+.uploadzone.on{border-color:var(--brand2);background:#eef7fa}
 .uploadzone .uploadicon{font-size:34px;display:block;margin-bottom:6px}
 .uploadzone .uploadmain{display:block;font-weight:700;color:var(--brand);font-size:15px}
 .uploadzone .uploadsub{display:block;font-size:12px;color:#8b94a0;margin-top:4px}
