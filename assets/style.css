@@ -170,3 +170,7 @@ html{scroll-behavior:smooth}
   .sticky-cta{display:block}
   body{padding-bottom:76px}
 }
+
+/* ===== Adsterra 広告スロット ===== */
+.adsterra-slot{margin:18px 0;text-align:center;overflow:hidden}
+.adsterra-slot:empty{display:none}

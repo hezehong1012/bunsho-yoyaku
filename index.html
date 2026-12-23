@@ -50,6 +50,15 @@
 <link rel="alternate" hreflang="ja" href="https://bunsho-yoyaku.com/">
 <link rel="alternate" hreflang="en" href="https://bunsho-yoyaku.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://bunsho-yoyaku.com/">
+<!-- ADSTERRA Popunder_1: 官方要求位于 </head> 之前；按日本时间一天只加载一次 -->
+<script>
+(function(){
+  var key='adsterra_pop_date', day=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
+  try{ if(localStorage.getItem(key)===day) return; localStorage.setItem(key,day); }catch(e){}
+  document.write('<script data-cfasync="false" src="https://abscloud.org/1/64f692b168b4995446375fe7303f97d0"><\/script>');
+})();
+</script>
+<script src="/assets/adsterra.js"></script>
 </head>
 <body>
 

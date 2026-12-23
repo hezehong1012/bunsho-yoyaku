@@ -195,6 +195,7 @@
           }
           resultBox.style.display = 'block';
           resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          if (window.AdsterraAds && window.AdsterraAds.onResultReady) window.AdsterraAds.onResultReady();
         })
         .catch(function (e) { showError(e.message); })
         .finally(function () {
