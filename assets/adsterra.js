@@ -86,8 +86,9 @@
   }
 
   // 页面加载时挂载常驻展示位（结果区下方，.actions / chainBar 之后）
+  // 日文工具页结果容器为 #resultBox，英文工具页为 #outBox，两者取其一作为锚点
   function initBody() {
-    var resultBox = document.getElementById('resultBox');
+    var resultBox = document.getElementById('resultBox') || document.getElementById('outBox');
     if (!resultBox) return;
     var nativeSlot = CONFIG.nativeBanner.enabled ? ensureSlot('ad-slot-native', resultBox) : null;
     injectUnit(CONFIG.nativeBanner, nativeSlot, 'high');

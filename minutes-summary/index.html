@@ -89,7 +89,15 @@
 <link rel="alternate" hreflang="ja" href="https://bunsho-yoyaku.com/minutes-summary/">
 <link rel="alternate" hreflang="en" href="https://bunsho-yoyaku.com/en/meeting-notes/">
 <link rel="alternate" hreflang="x-default" href="https://bunsho-yoyaku.com/minutes-summary/">
-</head>
+<!-- ADSTERRA Popunder_1: official script goes right before the head closing tag; at most once per day (JST) -->
+<script>
+(function(){
+  var key='adsterra_pop_date', day=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
+  try{ if(localStorage.getItem(key)===day) return; localStorage.setItem(key,day); }catch(e){}
+  document.write('<script data-cfasync="false" src="https://abscloud.org/1/64f692b168b4995446375fe7303f97d0"><\/script>');
+})();
+</script>
+<script src="/assets/adsterra.js"></script></head>
 <body>
 
 <header>
